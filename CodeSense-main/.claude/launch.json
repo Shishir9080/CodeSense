@@ -1,0 +1,11 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    {
+      "name": "codesense",
+      "runtimeExecutable": "chainlit",
+      "runtimeArgs": ["run", "app.py", "--watch"],
+      "port": 8000
+    }
+  ]
+}
